@@ -20,4 +20,4 @@
 
 
 ### ArrayUtil Class
-The ArrayUtil class is a class with different methods to more easely 
+The ArrayUtil class is a class with different methods to more easily 
