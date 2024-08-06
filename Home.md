@@ -20,4 +20,6 @@
 
 
 ### ArrayUtil Class
-The ArrayUtil class is a class with different methods to more easily work with Arrays in base Java. Event though the ArrayList class has more and better methods and functionality, this is just one of the classes of a Library that I make for Training my coding skills.
+The ArrayUtil class is a class with different methods to more easily work with Arrays in base Java. Event though the ArrayList class has more and better methods and functionality, this is just one of the classes of a Library that I make for Training my coding skills. It contains the following methods:
+* **_arrayPrint_** - Prints the Array with one space between each entry.
+* **_arrayAdd_** - Adds the specified value to the end of the array-
