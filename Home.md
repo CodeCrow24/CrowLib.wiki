@@ -25,9 +25,13 @@ The ArrayUtil class is a class with different methods to more easily work with A
 * **_arrayAdd_** - Adds the specified value to the end of the array.
 * **_arrayClear_** - Removes duplicate entries from an Array.
 * **_arrayIn_**  - Checks if the specified value is in the specified array.
+* **_arraySort_** - Sorts the array either numerically or alphabetically.
 
 These are all supported Data types:
 - Int
+- Long
+- Short
+- Byte
 - String
 - Boolean
 - Double
