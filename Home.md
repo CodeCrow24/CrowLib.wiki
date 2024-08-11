@@ -52,6 +52,7 @@ Methods:
 * **_startBar_** - Initializes Loading Bar, with specified title.
 * **_startSpinner_** Initializes Spinner, with specified title.
 * **_setSpinnerType_** - Sets the Spinners Visuals.
+* **_setCustom_** - Sets the visuals to any ascii symbols.
 
 Possible Spinner types:
 * spinner - Rotating line. 1. frame: '/' last frame: '|'
@@ -61,4 +62,5 @@ Possible Loading Bars:
 * dot - "|||||....."
 * line - "═════-----"
 * bar - "█████░░░░░"
+* custom - defined by programmer
 * default - "▓▓▓▓▓»»»»»"
