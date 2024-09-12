@@ -51,7 +51,30 @@ The 'arrayClear' method is used to remove any duplicate values from an array.
 Example:  
 `char[] array = {'H', 'E', 'L', 'L', 'O'};` create char array.  
   
-`ArrayUtil utility = new ArrayUtil;`  
+`ArrayUtil utility = new ArrayUtil;`  create ArrayUtil object  
+  
+`array = utility.arrayClear(array);`  clear array using the arrayClear method  
+  
+`System.out.println(array);` print array  
+  
+output will be:  
+`Helo`
+
+***
+
+### **arraySort**
+The 'arraySort' is used to sort an array (obviously). It sorts either numerically or alphabetically depending on the type of the array.  
+Example:
+`int[] array = [1, 3, 2, 7, 4, 6, 5];` create array  
+  
+`ArrayUtil utility = new ArrayUtil;`  create ArrayUtil object    
+  
+`array = utility.arraySort(array);` sort array  
+  
+`System.out.println(array);` print sorted array
+  
+output will be:  
+`[1, 2, 3, 4, 5, 6, 7]`
   
 
   
